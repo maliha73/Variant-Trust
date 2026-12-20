@@ -24,7 +24,7 @@ hasan.mahmud@ewubd.edu
 # Project Resources
 
 - **Overleaf Project Link** — https://www.overleaf.com/project/6b2830eb41e3e0eaac4a4495/share#699fab76aeb1e35c5a1d3dc62686d0039577a2d93a8c837d
-- **GitHub Repository Link** — ____________________
+- **GitHub Repository Link** — https://github.com/maliha73/Variant-Trust
 - **Dataset Name and Link** — [NCBI ClinVar summary files](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/). The study used the 9 December 2026 snapshot.
 - **Google Drive Project Folder Link** — https://drive.google.com/drive/folders/13YjQ8SPq15yj5bgJDsLroLWbTK0MvUu9?usp=drive_link
 - **Related Research Papers Folder Link** — https://drive.google.com/drive/folders/1pJCPEttON0evadmPEQtjllXDT3N5qcdX?usp=drive_link

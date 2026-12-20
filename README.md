@@ -23,11 +23,11 @@ hasan.mahmud@ewubd.edu
 
 # Project Resources
 
-- **Overleaf Project Link** — ____________________
+- **Overleaf Project Link** — https://www.overleaf.com/project/6b2830eb41e3e0eaac4a4495/share#699fab76aeb1e35c5a1d3dc62686d0039577a2d93a8c837d
 - **GitHub Repository Link** — ____________________
 - **Dataset Name and Link** — [NCBI ClinVar summary files](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/). The study used the 9 December 2026 snapshot.
-- **Google Drive Project Folder Link** — ____________________
-- **Related Research Papers Folder Link** — ____________________
+- **Google Drive Project Folder Link** — https://drive.google.com/drive/folders/13YjQ8SPq15yj5bgJDsLroLWbTK0MvUu9?usp=drive_link
+- **Related Research Papers Folder Link** — https://drive.google.com/drive/folders/1pJCPEttON0evadmPEQtjllXDT3N5qcdX?usp=drive_link
 - **Additional Documents/Resources** — [ClinVar downloads](https://www.ncbi.nlm.nih.gov/clinvar/docs/downloads/), [review status](https://www.ncbi.nlm.nih.gov/clinvar/docs/review_status/) and [data use guidance](https://www.ncbi.nlm.nih.gov/clinvar/docs/maintenance_use/).
 
 # Individual Contributions
